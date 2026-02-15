@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Day 4 - Advanced CSS</title>
+
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+
+        body{
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            font-family:Arial, sans-serif;
+            background:linear-gradient(135deg, #667eea, #764ba2);
+        }
+
+        .card{
+            width:350px;
+            padding:30px;
+            background:rgba(255,255,255,0.15);
+            backdrop-filter:blur(10px);
+            border-radius:15px;
+            text-align:center;
+            color:white;
+            box-shadow:0 8px 25px rgba(0,0,0,0.3);
+            transition:0.3s;
+        }
+
+        .card:hover{
+            transform:scale(1.05);
+        }
+
+        .card h1{
+            margin-bottom:15px;
+        }
+
+        .card p{
+            margin-bottom:20px;
+            line-height:1.5;
+        }
+
+        .btn{
+            display:inline-block;
+            padding:12px 25px;
+            background:white;
+            color:#764ba2;
+            text-decoration:none;
+            font-weight:bold;
+            border-radius:25px;
+            transition:0.3s;
+        }
+
+        .btn:hover{
+            background:#222;
+            color:white;
+        }
+
+        .info-box{
+            margin-top:20px;
+            padding:15px;
+            background:white;
+            color:black;
+            border-radius:10px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="card">
+        <h1>Jayesh 🚀</h1>
+        <p>
+            Future Full Stack Developer learning HTML, CSS,
+            JavaScript and building real world projects.
+        </p>
+
+        <a href="#" class="btn">View Projects</a>
+
+        <div class="info-box">
+            <strong>Skills:</strong> HTML | CSS | JS | React | Node
+        </div>
+    </div>
+
+</body>
+</html>
